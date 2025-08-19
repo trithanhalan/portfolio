@@ -1,0 +1,330 @@
+
+/* Reset some base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  font-family: Arial, sans-serif;
+  color: #0F172A;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+a {
+  color: #2563EB;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #f0f0f0;
+}
+nav .nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  font-weight: 500;
+}
+#hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 80px 0;
+  background-image: url('hero.png');
+  background-size: cover;
+  background-position: center;
+  color: #0F172A;
+}
+#hero .hero-inner {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 900px;
+}
+#hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+#hero h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+#hero p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+#hero .cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+#hero .cta-buttons a {
+  padding: 10px 20px;
+  border-radius: 4px;
+  border: 1px solid #2563EB;
+  color: #2563EB;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+#hero .cta-buttons a.primary {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
+#hero .cta-buttons a:hover {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
+#hero .stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+#hero .stat {
+  background-color: #F3F4F6;
+  padding: 10px 15px;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+}
+section {
+  padding: 60px 0;
+}
+section h3 {
+  font-size: 1.75rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+#skills {
+  background-color: #F9FAFB;
+}
+#skills .skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+#skills .skills-left,
+#skills .skills-right {
+  flex: 1;
+}
+#skills ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+#skills .badge {
+  display: inline-block;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  padding: 5px 10px;
+  background-color: #E2E8F0;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+#skills .resume-container {
+  width: 100%;
+  max-height: 600px;
+  overflow: hidden;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+}
+#skills .experience {
+  margin-top: 20px;
+}
+#skills .experience h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+#skills .experience ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+#projects .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+#projects .card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+#projects .card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+#projects .card .stack {
+  margin-bottom: 10px;
+}
+#projects .card .stack span {
+  background-color: #EFF6FF;
+  color: #2563EB;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  margin-right: 5px;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+#projects .card ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+#projects .card .links a {
+  margin-right: 10px;
+  font-size: 0.85rem;
+  color: #2563EB;
+  border-bottom: 1px dashed transparent;
+  transition: border-color 0.2s;
+}
+#projects .card .links a:hover {
+  border-color: #2563EB;
+}
+#education .timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#education .timeline-item {
+  background-color: #FFFFFF;
+  padding: 15px;
+  border-left: 4px solid #2563EB;
+  border-radius: 4px;
+}
+#education .timeline-item h4 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+#education .timeline-item p {
+  font-size: 0.9rem;
+  margin-bottom: 3px;
+}
+#education .certifications {
+  margin-top: 30px;
+}
+#education .certifications .badge {
+  background-color: #EFF6FF;
+  color: #2563EB;
+  padding: 5px 10px;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+#awards ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+#transcripts .document-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+#transcripts .doc-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#transcripts .doc-card button,
+#transcripts .doc-card a {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+#transcripts .doc-card button:disabled {
+  background-color: #A5B4FC;
+  cursor: default;
+}
+#contact {
+  background-color: #F9FAFB;
+  text-align: center;
+}
+#contact form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#contact input, #contact textarea {
+  padding: 10px;
+  border: 1px solid #D1D5DB;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+#contact button {
+  padding: 10px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+#contact button:hover {
+  background-color: #1E3A8A;
+}
+footer {
+  background-color: #0F172A;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 20px;
+}
+footer a {
+  color: #93C5FD;
+  margin: 0 10px;
+  font-size: 0.85rem;
+}
+@media (min-width: 768px) {
+  #hero {
+    padding: 120px 0;
+  }
+  #skills .skills-grid {
+    flex-direction: row;
+  }
+  #skills .skills-left,
+  #skills .skills-right {
+    padding: 0 20px;
+  }
+}
